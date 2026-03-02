@@ -1,0 +1,29 @@
+# Sensitive files
+includes/config.php
+*.log
+*.sql
+
+# Admin hash generator (if you still have it)
+generate_hash.php
+generate_admin_hash.php
+
+# Images (optional - if you don't want to track images)
+# assets/images/*
+
+# System files
+.DS_Store
+Thumbs.db
+*.bak
+
+# IDE files
+.vscode/
+.idea/
+*.swo
+*.swp
+
+# Vendor directories (if you add any later)
+vendor/
+node_modules/
+
+# Logs
+*.log
